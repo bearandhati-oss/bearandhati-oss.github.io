@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["LA7W3PBZY2.com.paddleproc.folkguard"],
+        "components": [
+          { "/": "/folkguard/join*", "comment": "Family invite links" }
+        ]
+      }
+    ]
+  }
+}
