@@ -48,7 +48,7 @@ footer { margin-top: 56px; color: #9E9E9E; font-size: 14px; }
 
 <h2>The two lookups that leave your phone</h2>
 <p>When you log a food that is not in OnCycle's built-in list, the app looks it up in FoodData Central, a public food database run by the U.S. Department of Agriculture. That request contains only the food words you typed, for example "burrito bowl". It does not contain your name, your goals, your cycle, your stack or anything else. As with any internet request, the USDA service can see your IP address. If you add your own free USDA API key in Settings, that key is sent with the lookup. USDA's handling of requests is covered by its own policies.</p>
-<p>When you scan a barcode, OnCycle sends only that barcode number to Open Food Facts, a free public product database, to get the product's label numbers. Nothing about you is included. As with any internet request, that service can see your IP address, and its handling of requests is covered by its own policies.</p>
+<p>When you scan a barcode, OnCycle sends only that barcode number to Open Food Facts, a free public product database, to get the product's label numbers. If that database has no usable serving information for the product, OnCycle sends the same barcode number to USDA FoodData Central to look it up there. Nothing about you is included. As with any internet request, each service can see your IP address, and its handling of requests is covered by its own policies.</p>
 <p>If you prefer that nothing leaves your phone, use the built-in foods, "Scan label", or "Enter numbers myself".</p>
 
 <h2>Camera and photos</h2>
